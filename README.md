@@ -23,7 +23,7 @@ chmod +x pi/deskos_voice_setup.sh
 ```
 
 ## Android app (APK)
-A ready-to-install debug build is in [`android/apk/DeskOS-app-debug.apk`](android/apk/DeskOS-app-debug.apk). Download it on your phone, allow "install unknown apps", and install. It is a debug build for personal use, so Android may show a warning. Its built-in token must match `PHONE_TOKEN` on the Pi.
+A ready-to-install debug build is in [`android/apk/deskos_V5.5.apk`](android/apk/deskos_V5.5.apk). Download it on your phone, allow "install unknown apps", and install. It is a debug build for personal use, so Android may show a warning. Its built-in token must match `PHONE_TOKEN` on the Pi.
 
 ## Security note
 Change `PHONE_TOKEN` in the Pi script and `token` in `MainActivity.kt` to your own secret. The API is meant for a trusted home network only.
