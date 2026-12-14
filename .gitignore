@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.config/
+settings.json
+*.apk
+local.properties
