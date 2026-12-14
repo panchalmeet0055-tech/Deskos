@@ -63,7 +63,7 @@ class MusicNotificationListener : NotificationListenerService() {
         }
     }
 
-    private val token = "deskos-home-secret"
+    private val token = "CHANGE-ME"
 
     private var commandServer: ServerSocket? = null
     private var serverThread: Thread? = null
